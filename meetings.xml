@@ -19582,4 +19582,21 @@ operations as effectively as possible.</abstract>
     <attendance>?</attendance>
     <minutes><volume>12</volume><page>?</page></minutes>
   </meeting>
+  <meeting>
+    <number>1067</number>
+    <date>2026-11-30</date>
+    <type>talk</type>
+    <sub>
+      <speaker>
+        <stitle>Prof.</stitle>
+        <first>E.</first>
+        <last>Pajer</last>
+      </speaker>
+      <title>Making Sense of Making the Universe</title>
+      <abstract>In this talk we will take a fast-paced journey through space and time, from the Big Bang to the galaxies we see today. We will discover how astronomers learned that the Universe is expanding, why most of what exists is invisible “dark matter” and “dark energy,” and how light from the early Universe still surrounds us as a cosmic afterglow. Most surprisingly, we will see how everything, from galaxies to people, may have originated from tiny quantum fluctuations, smaller than an atom, stretched across the cosmos. Cosmology turns the Universe itself into a giant experiment, allowing us to test the deepest laws of nature using telescopes instead of laboratories. This lecture is an invitation to explore some of the biggest ideas ever imagined, and to see how simple questions about the night sky lead to profound insights about reality itself.</abstract>
+    </sub>
+    <venue>Centre for Mathematical Sciences MR2</venue>
+    <attendance>?</attendance>
+    <minutes><volume>12</volume><page>?</page></minutes>
+  </meeting>
 </meetings>
