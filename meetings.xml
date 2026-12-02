@@ -19599,4 +19599,21 @@ operations as effectively as possible.</abstract>
     <attendance>?</attendance>
     <minutes><volume>12</volume><page>?</page></minutes>
   </meeting>
+  <meeting>
+    <number>1068</number>
+    <date>2026-12-02</date>
+    <type>talk</type>
+    <sub>
+      <speaker>
+        <stitle>Prof.</stitle>
+        <first>D.</first>
+        <last>Ranganathan</last>
+      </speaker>
+      <title>Graphs and Riemann surfaces – a weird and wonderful analogy</title>
+      <abstract>Riemann surfaces are objects of complex analysis, topology, and algebraic geometry. They have been a source of mysteries for two centuries. In the last few decades, mathematicians have noticed a strangely analogous set of structures within the world of discrete mathematics, specifically, inside the world of finite graphs. It’s like the theorems contain all the same words but those words have totally different meanings. I’ll tell you a little about this analogy and how one might use it.</abstract>
+    </sub>
+    <venue>Centre for Mathematical Sciences MR2</venue>
+    <attendance>?</attendance>
+    <minutes><volume>12</volume><page>?</page></minutes>
+  </meeting>
 </meetings>
