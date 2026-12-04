@@ -19616,4 +19616,23 @@ operations as effectively as possible.</abstract>
     <attendance>?</attendance>
     <minutes><volume>12</volume><page>?</page></minutes>
   </meeting>
+  <meeting>
+    <number>1069</number>
+    <date>2026-12-04</date>
+    <type>talk</type>
+    <joint>Cambridge Alignment Theory</joint>
+    <joint>Cambridge AI Safety Hub</joint>
+    <sub>
+      <speaker>
+        <stitle>Mr</stitle>
+        <first>N.</first>
+        <last>Nanda</last>
+      </speaker>
+      <title>How I’m currently thinking about interpretability and AGI Safety</title>
+      <abstract>Neel will talk about how he currently sees the current big picture of AI and its implications, give an overview of recent developments in the field of AI interpretability, and talk about how interpretability could be used to make AGI safer.</abstract>
+    </sub>
+    <venue>Babbage Lecture Theatre</venue>
+    <attendance>?</attendance>
+    <minutes><volume>12</volume><page>?</page></minutes>
+  </meeting>
 </meetings>

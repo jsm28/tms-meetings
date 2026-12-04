@@ -13,7 +13,8 @@ mdash = '\u2014'
 rsquo = '\u2019'
 ldquo = '\u201c'
 rdquo = '\u201d'
-joint_societies = ('Adams Society', 'Archimedeans', 'Emmy Noether Society',
+joint_societies = ('Adams Society', 'Archimedeans', 'Cambridge AI Safety Hub',
+                   'Cambridge Alignment Theory', 'Emmy Noether Society',
                    'Imperial MathSoc', 'Invariants', 'Magpie and Stump',
                    'Mathematics Research Students'+rsquo+' Tea Club',
                    'New Pythagoreans', 'Trinity College Music Society',
